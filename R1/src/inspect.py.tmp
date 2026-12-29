@@ -1,0 +1,13 @@
+import numpy as np,collections
+from pathlib import Path
+from scipy.sparse.csgraph import connected_components
+from scipy.sparse import coo_matrix
+for file in sorted(Path('CAD').glob('*.STL')):
+ arr=np.fromfile(file,dtype='3f4,(3,3)f4,u2',offset=84)
+ v=arr['f1']; pts,ix=np.unique(v.reshape(-1,3),axis=0,return_inverse=True);ix=ix.reshape(-1,3)
+ edges=np.concatenate([ix[:,[0,1]],ix[:,[1,2]],ix[:,[2,0]]])
+ graph=coo_matrix((np.ones(len(edges)),edges.T),shape=(len(pts),len(pts)))
+ counts=collections.Counter(map(tuple,np.sort(edges,axis=1)))
+ vol=(np.cross(v[:,0],v[:,1])*v[:,2]).sum()/6
+ print(file.name,len(v),np.round(np.ptp(pts,axis=0),3),collections.Counter(counts.values()),connected_components(graph,directed=False)[0],round(vol,2))
+

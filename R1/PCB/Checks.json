@@ -1,0 +1,24 @@
+{
+  "components": 167,
+  "pins": 359,
+  "matching_nets": 46,
+  "smt": 160,
+  "pcb_drc": [],
+  "schematic_warnings": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "55a7d032b22d4967",
+          "sheet": "dbe44d4fa62d2d85",
+          "name": "Q1($1I173)"
+        }
+      ]
+    }
+  ],
+  "firmware_bytes": 2324,
+  "simulated_seconds": 43200,
+  "led_combinations": 132,
+  "bench_tested": false
+}

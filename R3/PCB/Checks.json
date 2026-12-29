@@ -1,0 +1,62 @@
+{
+  "components": 163,
+  "pins": 359,
+  "matching_nets": 46,
+  "smt": 160,
+  "tht": 1,
+  "pcb_drc": [],
+  "schematic_warnings": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "55a7d032b22d4967",
+          "sheet": "dbe44d4fa62d2d85",
+          "name": "Q1($1I173)"
+        }
+      ]
+    }
+  ],
+  "firmware_bytes": 2324,
+  "simulated_seconds": 43200,
+  "led_combinations": 132,
+  "bench_tested": false,
+  "revision": "R3",
+  "editor": "lceda-pro 4.1.126.e878aa07",
+  "routing": {
+    "lines": 1883,
+    "vias": 316,
+    "gnd_vias": 83,
+    "non_ground_vias": 233,
+    "pours": [
+      "GND_TOP",
+      "GND_BOTTOM"
+    ],
+    "keep_islands": false,
+    "moved": [
+      "C1",
+      "C7",
+      "C8"
+    ],
+    "XI_total_mm": 4.627,
+    "XO_total_mm": 4.627,
+    "LX_total_mm": 5.265
+  },
+  "J1": [
+    "VCC (VTref)",
+    "SWDIO",
+    "SWCLK",
+    "NRST",
+    "GND"
+  ],
+  "unchanged_gerber_geometry": [
+    "outline",
+    "top silk",
+    "top solder mask",
+    "top paste"
+  ],
+  "host_scan_checks": 129600,
+  "mechanical_revision": "R2",
+  "plug_min_nominal_mm": 1.1
+}

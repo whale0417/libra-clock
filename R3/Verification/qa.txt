@@ -1,0 +1,21 @@
+unchanged Gerber_BoardOutlineLayer.GKO
+unchanged Gerber_TopSilkscreenLayer.GTO
+unchanged Gerber_TopSolderMaskLayer.GTS
+unchanged Gerber_TopPasteMaskLayer.GTP
+Gerber_TopLayer.GTL 45
+Gerber_BottomLayer.GBL 42
+before 272 7 265
+final 316 83 233
+XI 4.627
+XO 4.627
+LX 5.265
+top keepout coverage 0.0
+native COMPONENT 163 163
+native PAD_NET 359 359
+native POUR 2 2
+native POURED 2 2
+native VIA 316 316
+native LINE 1883 1883
+native POLY 650 650
+native TEARDROP 1136 1136
+PASS

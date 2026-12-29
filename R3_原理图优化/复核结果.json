@@ -1,0 +1,30 @@
+{
+  "editor": "lceda-pro",
+  "schematic": "Schematic1 / P1",
+  "components": 163,
+  "pins": 359,
+  "net_count": 46,
+  "net_labels_before": 382,
+  "net_labels_after": 76,
+  "pin_differences": 0,
+  "component_property_changes": 0,
+  "wire_groups_connected": true,
+  "unexpected_contacts": 0,
+  "reopened": true,
+  "erc": [
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "55a7d032b22d4967",
+          "sheet": "dbe44d4fa62d2d85",
+          "name": "Q1($1I173)"
+        }
+      ]
+    }
+  ],
+  "PCB_tracks_vias_pours_placement_unchanged": true,
+  "PCB_note": "PCB 顶层天秤座丝印在两次读取之间从文字变为图形。此次只修改了原理图，完整工程保留导出时的 PCB 状态。",
+  "scope": "原理图排版与电气一致性检查，未重新做 PCB 打样审查。"
+}

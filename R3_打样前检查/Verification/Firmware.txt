@@ -1,0 +1,5 @@
+FW HEX=BIN 2324 bytes, SP/reset/fault/SysTick/EXTI4_15 vectors PASS
+FW_LPR HEX=BIN 2564 bytes, SP/reset/fault/SysTick/EXTI4_15 vectors PASS
+PASS: 129600 GPIO selections vs exported schematic
+PASS: 129600 GPIO selections vs exported schematic
+PASS host mock: 3s LSE, RTC sync, 250ms timeout, 10s LSE timeout with rollover, alarm, STOP entry/return, held key

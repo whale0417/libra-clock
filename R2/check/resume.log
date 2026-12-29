@@ -1,0 +1,24 @@
+已连接到运行中的 SolidWorks 实例（ProgID: SldWorks.Application.33）
+当前文档: 零件15 (类型: 零件)
+J1 方针 2.54mm x 5
+J1 焊尾 3mm
+保存成功: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\04_PCB_REF_R2.SLDPRT
+04_PCB_REF_R2 {'status': 'warn', 'score': 90, 'issues': [{'code': 'sketch_quality_review_required', 'severity': 'warn', 'message': '建模草图的约束或驱动尺寸未通过回读。'}], 'recommendations': ['检查草图约束、Fix 与设计参数后重新验收。'], 'manual_review_required': True, 'manual_review_reason': '规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。'}
+已打开: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\01_Bezel_R2.SLDPRT
+已复用打开文档: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\02_Cover_R2.SLDPRT
+已打开: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\03_Button_R2.SLDPRT
+已复用打开文档: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\04_PCB_REF_R2.SLDPRT
+已打开: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\05_Holder_REF_R2.SLDPRT
+已打开: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\06_AAA_REF_R2.SLDPRT
+已创建新装配体文档
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\01_Bezel_R2.SLDPRT
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\02_Cover_R2.SLDPRT
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\03_Button_R2.SLDPRT
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\04_PCB_REF_R2.SLDPRT
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\05_Holder_REF_R2.SLDPRT
+已添加组件: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\06_AAA_REF_R2.SLDPRT
+Components 6
+{'status': 'pass', 'interference_count': 0, 'items': [], 'severity': 'none', 'manual_review_required': True, 'options': {'treat_subassemblies_as_components': False, 'treat_coincidence_as_interference': False, 'ignore_hidden_bodies': False, 'show_ignored_interferences': True, 'include_multibody_part_interferences': False}, 'errors': [], 'max_volume_mm3': None}
+保存成功: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\Libra_R2.SLDASM
+.STEP 导出成功: D:\BaiduSyncdisk\自动备份\codex项目\星轨钟\R2\CAD\Libra_R2.STEP
+Libra_R2 {'status': 'pass', 'score': 100, 'issues': [], 'recommendations': [], 'manual_review_required': True, 'manual_review_reason': '规则评分只能发现明显失败，最终几何是否符合用户意图仍需查看预览图或截图。'}

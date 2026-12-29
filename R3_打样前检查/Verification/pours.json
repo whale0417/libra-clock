@@ -1,0 +1,2 @@
+
+{"ok":true,"value":[[["c5cd12f9427440b6","GND",1,"solid",false,"GND_TOP",0.2],["fa92c14606f214a0","GND",2,"solid",false,"GND_BOTTOM",0.2]],2,["GND","VCC","NRST","KEY","K00","K01","K02","K03","K04","K05","K06","K07","K08","K09","K10","K11","S0","S1","S2","S3","S4","M0","M1","M2","M3","M4","H","VIN","BAT","BOOT","SWDIO","SWCLK","DS0","DS1","DS2","DS3","DS4","DM0","DM1","DM2","DM3","DM4","DH","XI","XO","LX"]],"logs":[],"durationMs":10}

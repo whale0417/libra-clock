@@ -1,0 +1,25 @@
+unchanged Gerber_BoardOutlineLayer.GKO
+unchanged Gerber_TopSilkscreenLayer.GTO
+unchanged Gerber_TopSolderMaskLayer.GTS
+unchanged Gerber_TopPasteMaskLayer.GTP
+Gerber_TopLayer.GTL 45
+Gerber_BottomLayer.GBL 42
+before 316 83 233
+final 316 83 233
+XI 4.627
+XO 4.627
+LX 5.265
+top keepout coverage 0.0
+native COMPONENT 163 163
+native PAD_NET 359 359
+native POUR 2 2
+native POURED 2 2
+native VIA 316 316
+native LINE 1878 1878
+native POLY 650 650
+native TEARDROP 1131 1131
+Removed GND lines fully covered 5
+Orphan teardrop references 0 []
+BOM, placement, masks, paste, silk and drill coordinates MATCH
+validated {'error': 0, 'warning': 11, 'info': 848, 'byCode': {'SCHEMA_REQUIRED': 11, 'REF_UNVERIFIABLE': 848}} []
+PASS
