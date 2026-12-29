@@ -1,4 +1,4 @@
-{"type":"DOCHEAD"}||{"docType":"SCH_PAGE","client":"10e837b01385e228","uuid":"dbe44d4fa62d2d85","updateTime":1797991983010,"version":"1797991983010","editVersion":"4.1.126"}|
+{"type":"DOCHEAD"}||{"docType":"SCH_PAGE","client":"40698716c0ee5f68","uuid":"dbe44d4fa62d2d85","updateTime":1797992877086,"version":"1797992877086","editVersion":"4.1.126"}|
 {"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0}|
 {"type":"COMPONENT","ticket":2,"id":"72cf36a3677a23cf"}||{"partId":"pid8a0e77bacb214e","x":0,"y":0,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"Drawing-Symbol_A4\",\"uuid\":\"ee216891db0288db\",\"source\":\"\"}","FootprintName":null},"zIndex":0}|
 {"type":"ATTR","ticket":3,"id":"16fb0cd6e8375f44"}||{"x":2547,"y":159,"rotation":0,"color":null,"fontFamily":null,"fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":"CENTER_MIDDLE","value":"94c66cad80a4f384","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"72cf36a3677a23cf","symbolPos":{"x":2547,"y":159,"rotation":0},"zIndex":2,"locked":false}|

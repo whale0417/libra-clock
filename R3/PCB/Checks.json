@@ -22,10 +22,14 @@
   "simulated_seconds": 43200,
   "led_combinations": 132,
   "bench_tested": false,
-  "revision": "R3",
+  "revision": "R3 Preflight",
   "editor": "lceda-pro 4.1.126.e878aa07",
   "routing": {
-    "lines": 1883,
+    "lines_before": 1883,
+    "lines_after": 1878,
+    "gnd_removed_mm": 20.3135,
+    "gnd_removed_segments": 5,
+    "gnd_uncovered_mm2": 0,
     "vias": 316,
     "gnd_vias": 83,
     "non_ground_vias": 233,
@@ -34,11 +38,7 @@
       "GND_BOTTOM"
     ],
     "keep_islands": false,
-    "moved": [
-      "C1",
-      "C7",
-      "C8"
-    ],
+    "moved": [],
     "XI_total_mm": 4.627,
     "XO_total_mm": 4.627,
     "LX_total_mm": 5.265
@@ -52,11 +52,12 @@
   ],
   "unchanged_gerber_geometry": [
     "outline",
-    "top silk",
-    "top solder mask",
-    "top paste"
+    "silk",
+    "solder mask",
+    "paste",
+    "drill coordinates"
   ],
-  "host_scan_checks": 129600,
-  "mechanical_revision": "R2",
-  "plug_min_nominal_mm": 1.1
+  "host_scan_checks_per_build": 129600,
+  "FW_LPR_bytes": 2564,
+  "mechanical_revision": "R2"
 }

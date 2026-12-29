@@ -1,6 +1,0 @@
-01_Bezel_R2.STL manifold, one shell [102.  102.   18.4] mm
-02_Cover_R2.STL manifold, one shell [101.8   101.766  17.   ] mm
-03_Button_R2.STL manifold, one shell [ 8.36   8.355 16.15 ] mm
-Rear view J1.1..5 [(5.08, -18.15), (2.54, -18.15), (-0.0, -18.15), (-2.54, -18.15), (-5.08, -18.15)]
-Cover vs plug 13 x 3.2 mm, nominal minimum radial clearance 1.1 mm
-Pin tips 8.70 mm deep, full seating plane 14.70 mm deep; tails nominally 1.40 mm above display PCB

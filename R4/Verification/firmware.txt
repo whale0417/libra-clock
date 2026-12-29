@@ -1,5 +1,0 @@
-ARM emulation PASS • 2567 bytes HEX/BIN + vectors
-43200 s x 3 hands vs R3 netlist, 23 GPIO and 12 reference positions
-2400 scan slots (including coincidences), 600 ms ticks, hour/minute edit blink boundaries
-No physical oscillator, power, key, STOP/wake or optical test.
-Mocked registers PASS: boot reload, timeout, blank rows at STOP, wake, double tap and setting 01:01:00.

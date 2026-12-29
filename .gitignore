@@ -6,14 +6,8 @@ __pycache__/
 # SolidWorks 评审截图（体积大，可由 review_*.json / summary.md 还原结论）
 **/review/*.bmp
 
-# 自动布线器栅格缓存（15 MB，可重新生成）
-R1/check/grid.bin
-
 # 各版本归档包（内容与版本目录重复）
 /Libra_*.zip
-
-# 本地测试夹具
-R4/src/localtest/
 
 # 系统文件
 Thumbs.db
