@@ -1,6 +1,10 @@
-# 星轨钟 · Libra
+# 星轨钟 · Libra — LED Matrix Clock on a Round PCB
 
 一个掌上大小的圆形 PCB 时钟。没有指针、没有屏幕：三圈共 132 颗 LED 沿着 Ø96 mm 的深蓝色板缘排布，用光点读出时、分、秒。板面以天秤座为主题，印有金色装饰铜弧与星点，背面一颗按键完成全部操作，两节 7 号电池供电。
+
+**English** · A palm-sized analog-style clock on a Ø96 mm round PCB: 132 LEDs in three rings (green seconds, blue minutes, amber hours) driven directly by a PY32F030 Cortex-M0+ MCU through a 12×11 matrix. Bare-metal C, on-chip RTC with a 32.768 kHz crystal, two AAA cells boosted to 3.6 V, PETG 3D-printed case. Open-source hardware: EasyEDA PCB files, Gerber, BOM, firmware, enclosure (SolidWorks / STEP / STL).
+
+**Keywords** · LED clock · LED matrix clock · PCB clock · round LED clock · analog-style LED clock · PY32F030 · Cortex-M0+ · bare-metal embedded C · EasyEDA / LCEDA · open-source hardware · low power · boost converter · 3D-printed case · LED 时钟 · 点阵时钟 · 圆形 PCB 时钟 · 星轨钟
 
 ![整机效果图](01-整机效果.png)
 
